@@ -1,0 +1,171 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "<pad>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<unk>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "<s>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "</s>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Whitespace"
+  },
+  "post_processor": null,
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": "<unk>",
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<s>": 2,
+      "</s>": 3,
+      "0": 4,
+      "1": 5,
+      "2": 6,
+      "3": 7,
+      "4": 8,
+      "a": 9,
+      "c": 10,
+      "d": 11,
+      "e": 12,
+      "h": 13,
+      "i": 14,
+      "k": 15,
+      "l": 16,
+      "m": 17,
+      "o": 18,
+      "r": 19,
+      "s": 20,
+      "t": 21,
+      "w": 22,
+      "is": 23,
+      "at": 24,
+      "ck": 25,
+      "dat": 26,
+      "el": 27,
+      "his": 28,
+      "hel": 29,
+      "ld": 30,
+      "lo": 31,
+      "mo": 32,
+      "or": 33,
+      "this": 34,
+      "wor": 35,
+      "data": 36,
+      "hello": 37,
+      "mock": 38,
+      "world": 39
+    },
+    "merges": [
+      [
+        "i",
+        "s"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "c",
+        "k"
+      ],
+      [
+        "d",
+        "at"
+      ],
+      [
+        "e",
+        "l"
+      ],
+      [
+        "h",
+        "is"
+      ],
+      [
+        "h",
+        "el"
+      ],
+      [
+        "l",
+        "d"
+      ],
+      [
+        "l",
+        "o"
+      ],
+      [
+        "m",
+        "o"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "t",
+        "his"
+      ],
+      [
+        "w",
+        "or"
+      ],
+      [
+        "dat",
+        "a"
+      ],
+      [
+        "hel",
+        "lo"
+      ],
+      [
+        "mo",
+        "ck"
+      ],
+      [
+        "wor",
+        "ld"
+      ]
+    ]
+  }
+}
